@@ -1,0 +1,19 @@
+How can I buy a vape with super-fast, immediate, and same-day delivery
+
+It is unfair to understate the importance of quick and reliable delivery of an item like electronic cigarette. Any user fears running out of his or her nicotine supply as there is physiological addiction involved. If a user does not get the regular fix, then the body craves for it and can lead to symptoms such as anxiety, uneasiness, and the constant thought of getting a vape drag. While we are against such addiction, and always tell people that it is best to neither smoke or vape. However, if someone is a smoker and is anyways addicted to nicotine and for some reason does not want to quit, or is unable to quit (which is unfortunately the case with most users), one can look at switching to consuming nicotine via a vape device rather than a combustible cigarette. To [buy vape online best price](https://stopvapes.com/) you can always visit Stop vapes.
+
+I am addicted to vapes what do I do?
+
+It is unfortunate that you are addicted to nicotine. And given this situation, we understand that it can be very frustrating when you do not have access to your daily dosage. You may witness anger, anxiety, hunger, shivering etc. when you suddenly stop giving your body nicotine. If you are able to withstand these symptoms and show strong will power and manage to go without vaping then it is highly commendable! Try breaking down the period of no-vaping into smaller goals. The first 3 hours are most difficult. Once you have done that, then your next goa is to remain without it until end of day 1, then day 3, day 7, day 30, day 60, day 90, day 120, day 365. If you cross 1 year, then it is a big victory for you. In case you relapse somewhere in the middle, then do not worry and start the whole process again.   
+
+My vape has been taken by the airport authorities what can I do?
+
+Do not worry as every day thousands and thousands of vapes get confiscated. According to speculation, some of these vapes could find their way back in the second hand market of e cigs for a cheaper price. It does feel bad to see an item of monetary value being taken away, and that mixed feeling comes coupled with the concern of being able to buy a replacement vape within the shortest time span possible. As you land at your destination, if you are in Gurgaon, Bangalore or Goa, you can buy a vape so fast that sometimes you will be handed a new vape as soon as you exit the airport. [Same day vape delivery Gurgaon](https://stopvapes.com/), Goa and Bangalore is possible via STOP vapes, the leading supplier of original vapes with the fastest delivery possible. 
+
+Can I vape in public in Bangalore, Goa, Gurgaon?
+
+If you are seen vaping in public then you do not need to worry as you are not the first one to do so. In fact, vaping has become so very popular in this part of the world (like in almost any other country) that if you are out in a club or bar somewhere, you will find that 50% of the nicotine users in the age group of 25-45 are vaping rather than smoking. If however you are in a very small town in a public area then people may be amused and ask you as to what you are doing. A bit of conversation, and you will be good to go. 
+
+How can I buy a new [vape with instant delivery](https://stopvapes.com/) in Gurgaon?
+
+If you want to avail express vape delivery in Gurugram or Gurgaon, Bangalore, or Goa, then look no further as STOP will do just that. We deliver vape or e cigs almost instantly. In some cases it can be as low as 10 minutes, 15 minutes, or 30 minutes to 1 hour. I can also be longer in the same day depending on traffic, rain, the time of order etc. If you order late then it is also possible that you get your supply the following day. If you are in some real emergency, our aim is to remove that discomfort, so please write to us at [care@stopvapes.com](mailto:care@stopvapes.com) and we will do whatever is in our power to deliver it as soon as possible.
